@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!--
+  affiliate-lab · WP Engine organic funnel · honest buyer's guide
+  PRE-PUBLISH CHECKLIST (do NOT publish until all true):
+   [ ] https://wpengine.com/plans/ replaced with the real affiliate link AFTER joining
+       wpengine.com/affiliate-program/ (do not invent a link)
+   [ ] Pricing re-verified at wpengine.com/plans/ on publish day (prices drift;
+       "first-year" caveat kept) and data-verified date updated
+   [ ]  set (or left no-op; localStorage fallback still works)
+   [ ] funnel/COMPLIANCE.md audit signed off
+  No AI imagery is used on this page by design (avoids the 2026 AI-disclosure
+  surface entirely; lower ban/again risk; honesty over flash).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Managed WordPress Hosting: an honest buyer's guide (is WP Engine worth it?)</title>
+<meta name="description" content="A plain, honest framework for deciding whether managed WordPress hosting is worth the money — and an unbiased look at WP Engine, including who should NOT buy it.">
+<link rel="canonical" href="https://raphaelbgr.github.io/wp-hosting-guide/">
+<style>
+  :root{--ink:#1a1a1a;--mut:#586069;--line:#e3e6ea;--accent:#0b6b53;--bg:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  main{max-width:760px;margin:0 auto;padding:0 20px 80px}
+  h1{font-size:2rem;line-height:1.25;margin:.6em 0 .3em}
+  h2{font-size:1.35rem;margin:2.2em 0 .5em;border-bottom:1px solid var(--line);padding-bottom:.25em}
+  h3{font-size:1.08rem;margin:1.6em 0 .3em}
+  a{color:var(--accent)}
+  .disclosure{background:#f6f8fa;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-size:.92rem;color:var(--mut);margin:18px 0}
+  .tldr{background:#f0f7f4;border-left:4px solid var(--accent);padding:14px 18px;border-radius:0 8px 8px 0;margin:22px 0}
+  table{border-collapse:collapse;width:100%;margin:18px 0;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  th{background:#f6f8fa}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:8px;margin:10px 0}
+  .cta:hover{filter:brightness(1.07)}
+  .verdict-box{border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:24px 0}
+  .pro::before{content:"+ ";color:var(--accent);font-weight:700}
+  .con::before{content:"− ";color:#b3261e;font-weight:700}
+  ul.tight li{margin:.3em 0}
+  footer{max-width:760px;margin:0 auto;padding:24px 20px;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem}
+  small.verified{color:var(--mut);font-size:.82rem}
+</style>
+</head>
+<body>
+<main>
+
+  <p class="disclosure" role="note">
+    <strong>Editorial note:</strong> this is an independent, unaffiliated guide. It is <em>not currently monetized</em> — there are no affiliate links on this page yet. If an affiliate relationship with WP&nbsp;Engine is added later it will be disclosed clearly, in this exact spot, and it will not change a word of the assessment below (which already tells you when <em>not</em> to buy).</p>
+
+  <h1>Managed WordPress hosting: an honest buyer's guide</h1>
+  <p>Most "best WordPress hosting" pages exist to push whatever pays the writer
+  most. This one starts from the opposite end: <strong>most websites do not need
+  managed WordPress hosting at all.</strong> Here's how to tell if yours does,
+  how to judge any provider, and a straight look at WP Engine — including the
+  people who should skip it.</p>
+
+  <div class="tldr">
+    <strong>TL;DR.</strong> Managed WordPress hosting is worth paying 5–10× the
+    price of cheap shared hosting <em>only</em> when your site makes or saves you
+    money and downtime/slowness/maintenance has a real cost. A hobby blog,
+    brochure site, or pre-revenue project does not clear that bar — cheap shared
+    hosting is the rational choice there. If your WordPress site <em>is</em> a
+    business asset, the maintenance and performance you stop having to think
+    about is usually worth it. WP Engine is a solid pick in that second case,
+    not a universal one.
+  </div>
+
+  <h2>What "managed" actually buys you (and what it doesn't)</h2>
+  <p>Stripped of marketing, managed WordPress hosting is you paying someone to
+  permanently own four chores: <strong>performance tuning, security/patching,
+  backups, and "the site is down" at 3 a.m.</strong> You are not buying magic
+  speed or more visitors. You are buying back time and removing a class of risk.
+  That trade is excellent if your time is scarce and the site matters, and a
+  waste if neither is true.</p>
+  <p>It does <em>not</em> fix a poorly built site, bloated plugins, or bad
+  content. No host can. Be honest with yourself about whether hosting is
+  actually your bottleneck before paying to upgrade it.</p>
+
+  <h2>How to judge any managed WordPress host</h2>
+  <p>Use these seven criteria for <em>every</em> provider, not just this one.
+  They're ordered by how often they actually decide satisfaction:</p>
+  <ul class="tight">
+    <li><strong>Support that fixes things</strong> — the real product. Test it
+      with a hard question <em>before</em> you commit.</li>
+    <li><strong>Performance under your real load</strong> — not benchmark
+      screenshots. Ask for, or measure, time-to-first-byte on a comparable site.</li>
+    <li><strong>Platform features included</strong> — staging, automatic daily
+      backups, one-click restore, CDN, free SSL, managed updates. Missing any of
+      these means hidden cost or hidden risk.</li>
+    <li><strong>Honest scalability</strong> — what a traffic spike actually costs
+      you (overage fees vs. throttling vs. graceful upgrade).</li>
+    <li><strong>Migration</strong> — will they move your existing site for free,
+      cleanly, without downtime?</li>
+    <li><strong>Price per value</strong> — not headline price. A plan's real
+      cost is price ÷ (hours saved + risk removed) for <em>your</em> situation.</li>
+    <li><strong>Lock-in</strong> — can you export and leave? Managed platforms
+      trade some portability for convenience; know the exit before the entrance.</li>
+  </ul>
+
+  <h2>WP Engine, assessed against those criteria</h2>
+  <p>WP Engine is a long-established managed-WordPress specialist (not a generic
+  host with a WordPress button). Here is the current plan structure, taken
+  directly from their pricing page —
+  <small class="verified">first-year pricing, verified 2026-05-17; providers
+  change prices, so confirm the live figure before you buy.</small></p>
+
+  <table>
+    <thead><tr><th>Plan</th><th>From*</th><th>Sites</th><th>Monthly visits</th><th>Storage</th><th>Notable</th></tr></thead>
+    <tbody>
+      <tr><td>Startup</td><td>$30/mo*</td><td>1</td><td>25,000</td><td>10 GB</td><td>CDN, auto SSL, 24/7 chat, daily backups, staging, migration</td></tr>
+      <tr><td>Professional</td><td>$55/mo*</td><td>3</td><td>75,000</td><td>15 GB</td><td>+ phone support, DDoS protection</td></tr>
+      <tr><td>Growth</td><td>$109/mo*</td><td>10</td><td>100,000</td><td>20 GB</td><td>Pro features at higher capacity</td></tr>
+      <tr><td>Scale</td><td>$276/mo*</td><td>30</td><td>400,000</td><td>50 GB</td><td>Isolated resources, 99.99% SLA</td></tr>
+      <tr><td>Core / Enterprise</td><td>$400+/mo / custom</td><td>—</td><td>high</td><td>—</td><td>NitroPack, managed WAF, dedicated team</td></tr>
+    </tbody>
+  </table>
+  <p><small class="verified">*Listed as first-year pricing on wpengine.com/plans/;
+  renewal pricing differs. Always check the live page for current terms.</small></p>
+
+  <div class="verdict-box">
+    <h3>Honest pros</h3>
+    <ul class="tight">
+      <li class="pro">Genuinely strong managed-WordPress support and infrastructure — the part you're actually paying for.</li>
+      <li class="pro">The platform essentials (staging, daily backups + restore, global CDN, auto SSL, free migration) are included from the entry plan, not upsold.</li>
+      <li class="pro">Built and tuned only for WordPress, which shows in fewer "fight the host" days.</li>
+    </ul>
+    <h3>Honest cons / who should NOT buy</h3>
+    <ul class="tight">
+      <li class="con">Visit-capped plans: a traffic spike or undercounting your real traffic means an upgrade conversation. Size honestly.</li>
+      <li class="con">First-year vs. renewal pricing gap — budget for the renewal, not the headline.</li>
+      <li class="con">Not for hobby/brochure/pre-revenue sites: at $30+/mo you are overpaying for a problem you don't have yet. Cheap shared hosting is the correct, non-embarrassing answer there.</li>
+      <li class="con">Not for sites needing deep server/root control or non-WordPress stacks — managed means constrained by design.</li>
+    </ul>
+  </div>
+
+  <h3>So, is it worth it?</h3>
+  <p>If your WordPress site earns or protects revenue, and an hour of your time
+  or an hour of downtime has a real number attached, WP Engine removes a
+  recurring tax on your attention and a tail risk to your business — and that's
+  usually worth the price. If your site is not yet that, keep your money, run
+  cheap shared hosting, and revisit this when the site actually matters. That's
+  not a sales answer; it's the correct one.</p>
+
+  <p>
+    <a class="cta" id="wpe-cta" href="https://wpengine.com/plans/"
+       rel="nofollow noopener" target="_blank"
+       data-evt="wpe_affiliate_click">Check current WP&nbsp;Engine plans &amp; pricing →</a><br>
+    <small class="verified">Opens WP Engine's official site so you
+    can verify current pricing and terms yourself before deciding.</small>
+  </p>
+
+  <h2>Honest note on alternatives</h2>
+  <p>WP Engine is not the only credible managed-WordPress option, and pretending
+  it is would fail the test this page is built on. Other established specialists
+  exist in the same category at different price/feature points. Apply the seven
+  criteria above to any of them with their <em>current</em> published terms
+  rather than trusting a comparison table (including this one) to stay accurate.
+  The right host is the one that best fits your specific site's load, your
+  budget, and how much you value not thinking about hosting.</p>
+
+</main>
+<footer>
+  <p><strong>Editorial note (repeated):</strong> independent unaffiliated guide; not monetized; any future affiliate relationship will be disclosed here.</p>
+  <p>Pricing verified 2026-05-17 against wpengine.com/plans/. Last content
+  review: 2026-05-17. Prices and terms change — verify on the official site.</p>
+</footer>
+<script>
+/* Privacy-light, dependency-free CTA measurement — the $0 gate proxy.
+   No cookies, no third-party scripts, no PII. Counts page view + CTA click in
+   localStorage and (optionally) fires one navigator.sendBeacon to a self-hosted
+   endpoint if  is configured. If not configured it is a
+   pure no-op beyond the local counter — the page still works. */
+(function(){
+  try{
+    var K="afflab_wpe";
+    var s=JSON.parse(localStorage.getItem(K)||'{"views":0,"clicks":0}');
+    s.views++; localStorage.setItem(K,JSON.stringify(s));
+    var ep="";
+    function send(ev){
+      if(ep && ep.indexOf("{{")!==0 && navigator.sendBeacon){
+        try{navigator.sendBeacon(ep,JSON.stringify({e:ev,t:Date.now(),p:location.pathname}));}catch(_){}
+      }
+    }
+    send("view");
+    var c=document.getElementById("wpe-cta");
+    if(c)c.addEventListener("click",function(){
+      s=JSON.parse(localStorage.getItem(K)||'{"views":0,"clicks":0}');
+      s.clicks++; localStorage.setItem(K,JSON.stringify(s));
+      send("cta_click");
+    });
+  }catch(_){}
+})();
+</script>
+</body>
+</html>
